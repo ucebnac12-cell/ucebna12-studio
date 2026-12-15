@@ -1,9 +1,12 @@
 ﻿# Instalace prostředí studia Učebna č.12 (spouštět v PowerShellu ve složce repozitáře)
 #   powershell -ExecutionPolicy Bypass -File setup.ps1
-$ErrorActionPreference = "Stop"
 Write-Host "== Python 3.12 (stabilní kvůli knihovnám pro GPU) =="
-try { py -3.12 --version } catch { py install 3.12 }
-if (-not (Test-Path .venv)) { py -3.12 -m venv .venv }
+py -3.12 --version 2>$null
+if ($LASTEXITCODE -ne 0) { py install 3.12 }
+py -3.12 --version
+if ($LASTEXITCODE -ne 0) { Write-Host "Python 3.12 se nepodařilo nainstalovat – spusť 'py install 3.12' ručně a setup zopakuj."; exit 1 }
+if (-not (Test-Path .venv\Scripts\python.exe)) { py -3.12 -m venv .venv }
+$ErrorActionPreference = "Stop"
 .\.venv\Scripts\python -m pip install --upgrade pip
 .\.venv\Scripts\python -m pip install -r requirements.txt
 Write-Host "== Chromium pro render grafiky =="
