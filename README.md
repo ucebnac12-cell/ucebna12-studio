@@ -11,7 +11,7 @@ powershell -ExecutionPolicy Bypass -File setup.ps1
 claude
 ```
 
-## Jak s tím pracovat (v Claude Code)
+## Jak s tím pracovat (v Claude Code) – podrobně v TAHAK.md
 | Napiš | Co se stane |
 |---|---|
 | `/novinky` | projde `H:\Ucebna\Vstup`, navrhne co s novými soubory |
