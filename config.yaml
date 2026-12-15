@@ -1,0 +1,26 @@
+# Učebna č.12 – nastavení systému
+rezim: usporny          # samostatny | usporny | minimalni  (viz docs/rezimy.md)
+
+cesty:
+  vstup: H:/Ucebna/Vstup
+  projekty: H:/Ucebna/Projekty
+  assets: H:/Ucebna/Assets
+
+prepis:
+  model: large-v3        # faster-whisper; na RTX 5060 Ti rychlé
+  jazyk: cs
+  zarizeni: cuda         # cuda | cpu (automatický fallback na cpu)
+
+video:
+  fps: 25
+  long: [1920, 1080]
+  short: [1080, 1920]
+  nahled_vyska: 540      # low-res náhled ke schválení
+  crf_final: 18
+  preset: veryfast
+
+zvuk:
+  loudness_short: -14    # LUFS
+  true_peak: -1.5
+  sfx_db: -10            # efekty pod hlasem
+  hudba_db: -24          # podklad pod hlasem v Shortu

@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+_lokalne/
+*.wav
+*.WAV
+*.mp4
+*.MP4
+*.mov
+*.mkv
+*.jpg
+*.png
+!assets/**/*.png
+!docs/**/*.png
+client_secret*.json
+token.json
+.env
